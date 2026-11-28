@@ -1,38 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://cleantechnica.com/2026/09/29/vla-2-0-vs-fsd-in-amsterdam-part-2-tesla-model-3/",
-      "date": "2026-09-29"
-    },
-    {
-      "url": "https://cleantechnica.com/2026/09/28/are-electric-trucks-cheaper-to-operate-than-diesel/",
-      "date": "2026-09-29"
-    },
-    {
-      "url": "https://cleantechnica.com/2026/09/28/solarlap-around-australia-on-green-power/",
-      "date": "2026-09-29"
-    },
-    {
-      "url": "https://www.canarymedia.com/articles/batteries/new-york-torage-contracts-big-battery",
-      "date": "2026-09-29"
-    },
-    {
-      "url": "https://www.canarymedia.com/articles/geothermal/global-first-next-gen-geothermal-fervo",
-      "date": "2026-09-29"
-    },
-    {
-      "url": "https://www.energy.gov/srs/savannah-river-site-history-1990-present",
-      "date": "2026-09-29"
-    },
-    {
-      "url": "https://www.energy.gov/srs/savannah-river-site-history-1950-1989",
-      "date": "2026-09-29"
-    },
-    {
-      "url": "https://heatmap.news/energy/sustainable-ai-model-dashboard",
-      "date": "2026-09-29"
-    },
-    {
       "url": "https://arxiv.org/abs/2609.36090",
       "date": "2026-09-30"
     },
@@ -3711,6 +3679,22 @@
     {
       "url": "https://heatmap.news/am/nvidia-drc-cobalt",
       "date": "2026-11-27"
+    },
+    {
+      "url": "https://www.carbonbrief.org/sinking-african-megacities-will-expose-seven-million-people-to-flooding-by-2050",
+      "date": "2026-11-28"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/11/27/monta-joins-chargehubs-passport-hub-north-americas-leading-ev-roaming-platform/",
+      "date": "2026-11-28"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/11/27/loblaw-hydrogen-truck-rockies-mobile-fuel/",
+      "date": "2026-11-28"
+    },
+    {
+      "url": "https://heatmap.news/politics/baaja-data-centers",
+      "date": "2026-11-28"
     }
   ]
 }
