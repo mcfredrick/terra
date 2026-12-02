@@ -1,94 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://arxiv.org/abs/2610.00034",
-      "date": "2026-10-02"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.00043",
-      "date": "2026-10-02"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.00219",
-      "date": "2026-10-02"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.00356",
-      "date": "2026-10-02"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.00605",
-      "date": "2026-10-02"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.00782",
-      "date": "2026-10-02"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.00792",
-      "date": "2026-10-02"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.00975",
-      "date": "2026-10-02"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.01835",
-      "date": "2026-10-02"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.02069",
-      "date": "2026-10-02"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.01677",
-      "date": "2026-10-02"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.00034",
-      "date": "2026-10-02"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.00043",
-      "date": "2026-10-02"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.00219",
-      "date": "2026-10-02"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.00356",
-      "date": "2026-10-02"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.00605",
-      "date": "2026-10-02"
-    },
-    {
-      "url": "https://cleantechnica.com/2026/10/01/texas-puc-greenlights-coal-plant-closure-renewables-construction-saving-millions-of-gallons-of-water-every-year/",
-      "date": "2026-10-02"
-    },
-    {
-      "url": "https://cleantechnica.com/2026/10/01/grid-connection-at-european-ports-airports-solutions-to-accelerate-transport-electrification/",
-      "date": "2026-10-02"
-    },
-    {
-      "url": "https://heatmap.news/energy/controlled-thermal-resources-stellantis",
-      "date": "2026-10-02"
-    },
-    {
-      "url": "https://heatmap.news/climate-tech/novele-series-a",
-      "date": "2026-10-02"
-    },
-    {
-      "url": "https://cleantechnica.com/2026/10/02/otec-ocean-thermal-energy-seawater-flow/",
-      "date": "2026-10-03"
-    },
-    {
-      "url": "https://www.canarymedia.com/articles/clean-fleets/diesel-prices-electric-truck-sales",
-      "date": "2026-10-03"
-    },
-    {
       "url": "https://cleantechnica.com/2026/10/03/hyflux-superconducting-motor-hydrogen-aviation/",
       "date": "2026-10-04"
     },
@@ -3499,6 +3411,58 @@
     {
       "url": "https://www.canarymedia.com/articles/heat-pumps/record-oil-prices-heat-pumps-new-england",
       "date": "2026-11-30"
+    },
+    {
+      "url": "https://github.com/Boavizta/boaviztapi",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://github.com/ebranlard/welib",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://github.com/wlcrs/huawei_solar",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://github.com/ebranlard/pyDatView",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/01/chinas-new-electric-airliner-could-serve-the-places-high-speed-rail-misses/",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/01/chinese-truckmakers-challenge-europe-on-home-turf-with-zero-emission-haulers/",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/01/mibot-hits-manufacturing-roadblock-as-kg-motors-rethinks-production-strategy/",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/01/vinfast-buys-ex-mercedes-nissan-plant-in-mexico/",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://www.canarymedia.com/articles/carbon-free-buildings/big-building-decarbonization-laws-results",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://www.canarymedia.com/articles/sea-transport/illinois-initiative-decarbonize-ports",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://www.canarymedia.com/articles/clean-energy/north-carolina-clean-transition-tariff-punt",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://www.canarymedia.com/articles/heat-pumps/maine-heat-pump-winter-discount",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://www.canarymedia.com/articles/electric-vehicles/uber-drivers-flocking-to-evs",
+      "date": "2026-12-02"
     }
   ]
 }
