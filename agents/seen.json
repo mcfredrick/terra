@@ -1,138 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://cleantechnica.com/2026/10/03/hyflux-superconducting-motor-hydrogen-aviation/",
-      "date": "2026-10-04"
-    },
-    {
-      "url": "https://cleantechnica.com/2026/10/03/australian-government-accelerates-renewable-energy-transition/",
-      "date": "2026-10-04"
-    },
-    {
-      "url": "https://heatmap.news/amazon-constellation-calvert",
-      "date": "2026-10-04"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.02466",
-      "date": "2026-10-05"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.02477",
-      "date": "2026-10-05"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.02674",
-      "date": "2026-10-05"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.02904",
-      "date": "2026-10-05"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.03059",
-      "date": "2026-10-05"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.03158",
-      "date": "2026-10-05"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.02553",
-      "date": "2026-10-05"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.03106",
-      "date": "2026-10-05"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.03313",
-      "date": "2026-10-05"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.03314",
-      "date": "2026-10-05"
-    },
-    {
-      "url": "https://arxiv.org/abs/2501.03135",
-      "date": "2026-10-05"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.02380",
-      "date": "2026-10-05"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.02411",
-      "date": "2026-10-05"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.02671",
-      "date": "2026-10-05"
-    },
-    {
-      "url": "https://arxiv.org/abs/2606.08475",
-      "date": "2026-10-05"
-    },
-    {
-      "url": "https://arxiv.org/abs/2606.13475",
-      "date": "2026-10-05"
-    },
-    {
-      "url": "https://arxiv.org/abs/2607.07425",
-      "date": "2026-10-05"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.02424",
-      "date": "2026-10-05"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.02466",
-      "date": "2026-10-05"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.02477",
-      "date": "2026-10-05"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.02674",
-      "date": "2026-10-05"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.02719",
-      "date": "2026-10-05"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.02830",
-      "date": "2026-10-05"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.02904",
-      "date": "2026-10-05"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.03059",
-      "date": "2026-10-05"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.03158",
-      "date": "2026-10-05"
-    },
-    {
-      "url": "https://cleantechnica.com/2026/10/04/seai-fabric-first-trap-heat-pumps/",
-      "date": "2026-10-05"
-    },
-    {
-      "url": "https://heatmap.news/plus/the-fight/spotlight/data-centers-ocean",
-      "date": "2026-10-05"
-    },
-    {
-      "url": "https://heatmap.news/am/amazon-constellation-calvert",
-      "date": "2026-10-05"
-    },
-    {
-      "url": "https://heatmap.news/daily/data-center-permitting-deal",
-      "date": "2026-10-05"
-    },
-    {
       "url": "https://www.canarymedia.com/articles/energy-efficiency/hidden-device-free-up-gigawatts-grid",
       "date": "2026-10-06"
     },
@@ -3463,6 +3331,126 @@
     {
       "url": "https://www.canarymedia.com/articles/electric-vehicles/uber-drivers-flocking-to-evs",
       "date": "2026-12-02"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=18181503",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=32324592",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=21024358",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=20015037",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=26301765",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=31921132",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=28601257",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=33999229",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=27335359",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=12906627",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=38144602",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=1676550",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=14232198",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=13259437",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=24552022",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=18610948",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=37480043",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://www.carbonbrief.org/climate-change-has-made-powerful-el-nino-6-5-times-more-likely",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/03/laser-drilling-geothermal-superhot-terrawave/",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/03/behind-the-meter-energy-storage-inside-residential-multifamily-buildings-a-year-of-success/",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/03/sustainability-partners-begins-delivery-of-130-electric-vehicles-ordered-by-new-mexico-dot/",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/03/from-solar-ebos-to-rapidly-deployable-power-voltage-energy-addresses-evolving-infrastructure-challenges/",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://www.canarymedia.com/articles/transmission/ai-tools-clean-power-grid",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://www.canarymedia.com/articles/carbon-capture/startup-testing-carbon-capture-in-canada",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://www.canarymedia.com/articles/heat-pumps/washington-will-push-homeowners-to-install-heat-pumps-when-acs-break",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://www.canarymedia.com/articles/geothermal/new-permitting-reform-geothermal-projects",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://www.canarymedia.com/articles/transmission/transmission-lines-winner-permitting-reform-bill",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://www.canarymedia.com/articles/transmission/us-bad-building-power-lines-permitting-reforms-baaja",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://rmi.org/2023/09/12/hello-world/",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://heatmap.news/plus/the-fight/qa/jesse-cohen-rmi",
+      "date": "2026-12-04"
     }
   ]
 }
