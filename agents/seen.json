@@ -1,14 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://www.canarymedia.com/articles/energy-efficiency/hidden-device-free-up-gigawatts-grid",
-      "date": "2026-10-06"
-    },
-    {
-      "url": "https://www.canarymedia.com/articles/virtual-power-plants/newsom-yes-to-virtual-power-plants",
-      "date": "2026-10-06"
-    },
-    {
       "url": "https://arxiv.org/abs/2610.08750",
       "date": "2026-10-07"
     },
@@ -3451,6 +3443,30 @@
     {
       "url": "https://heatmap.news/plus/the-fight/qa/jesse-cohen-rmi",
       "date": "2026-12-04"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/05/africas-growing-electric-motorcycle-manufacturing-sector-is-driving-increased-local-component-contribution-creating-much-needed-jobs-and-lowering-costs-for-riders/",
+      "date": "2026-12-05"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/05/h2haul-hydrogen-truck-trial-commercial-failure/",
+      "date": "2026-12-05"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/04/hyundai-motor-completes-ulsan-ev-plant-leading-future-mobility-manufacturing-innovation/",
+      "date": "2026-12-05"
+    },
+    {
+      "url": "https://heatmap.news/energy/baaja-uranium-enrichment",
+      "date": "2026-12-05"
+    },
+    {
+      "url": "https://heatmap.news/am/france-nuclear-canada-permitting",
+      "date": "2026-12-05"
+    },
+    {
+      "url": "https://heatmap.news/climate/el-nino-california-rain",
+      "date": "2026-12-05"
     }
   ]
 }
