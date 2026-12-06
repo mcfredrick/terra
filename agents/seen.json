@@ -1,38 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://arxiv.org/abs/2610.08750",
-      "date": "2026-10-07"
-    },
-    {
-      "url": "https://arxiv.org/abs/2604.26070",
-      "date": "2026-10-07"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.06859",
-      "date": "2026-10-07"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.07571",
-      "date": "2026-10-07"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.07841",
-      "date": "2026-10-07"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.07919",
-      "date": "2026-10-07"
-    },
-    {
-      "url": "https://github.com/wildmountainfarms/solarthing",
-      "date": "2026-10-07"
-    },
-    {
-      "url": "https://www.canarymedia.com/articles/electric-vehicles/tesla-evs-as-home-battery",
-      "date": "2026-10-07"
-    },
-    {
       "url": "https://arxiv.org/abs/2610.08948",
       "date": "2026-10-08"
     },
@@ -3467,6 +3435,18 @@
     {
       "url": "https://heatmap.news/climate/el-nino-california-rain",
       "date": "2026-12-05"
+    },
+    {
+      "url": "https://www.carbonbrief.org/iea-largest-energy-shock-in-history-is-turbocharging-electrification",
+      "date": "2026-12-06"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/05/motional-robotaxis-now-fully-driverless-on-uber-in-las-vegas/",
+      "date": "2026-12-06"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/06/hydrogen-station-zero-bids-germany-disposal/",
+      "date": "2026-12-06"
     }
   ]
 }
