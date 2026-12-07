@@ -1,118 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://arxiv.org/abs/2610.08948",
-      "date": "2026-10-08"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.09006",
-      "date": "2026-10-08"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.09060",
-      "date": "2026-10-08"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.09273",
-      "date": "2026-10-08"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.09366",
-      "date": "2026-10-08"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.09393",
-      "date": "2026-10-08"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.09395",
-      "date": "2026-10-08"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.09634",
-      "date": "2026-10-08"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.09181",
-      "date": "2026-10-08"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.09770",
-      "date": "2026-10-08"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.09859",
-      "date": "2026-10-08"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.10204",
-      "date": "2026-10-08"
-    },
-    {
-      "url": "https://arxiv.org/abs/2308.03985",
-      "date": "2026-10-08"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.09715",
-      "date": "2026-10-08"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.09898",
-      "date": "2026-10-08"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.10430",
-      "date": "2026-10-08"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.09668",
-      "date": "2026-10-08"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.08948",
-      "date": "2026-10-08"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.09006",
-      "date": "2026-10-08"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.09060",
-      "date": "2026-10-08"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.09273",
-      "date": "2026-10-08"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.09366",
-      "date": "2026-10-08"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.09393",
-      "date": "2026-10-08"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.09395",
-      "date": "2026-10-08"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.09634",
-      "date": "2026-10-08"
-    },
-    {
-      "url": "https://www.canarymedia.com/articles/clean-energy/new-group-small-towns-clean-energy",
-      "date": "2026-10-08"
-    },
-    {
-      "url": "https://heatmap.news/climate-tech/hertha-metals-factory",
-      "date": "2026-10-08"
-    },
-    {
-      "url": "https://heatmap.news/podcast/shift-key-155-kurt-kelty",
-      "date": "2026-10-08"
-    },
-    {
       "url": "https://www.canarymedia.com/articles/nuclear/constellation-google-nuclear-uprates",
       "date": "2026-10-10"
     },
@@ -3447,6 +3335,218 @@
     {
       "url": "https://cleantechnica.com/2026/12/06/hydrogen-station-zero-bids-germany-disposal/",
       "date": "2026-12-06"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.06659",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.06752",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.06812",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.06835",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.06999",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.07160",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.07209",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.07531",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.07601",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.07605",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.07728",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.07859",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.12761",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://github.com/wildmountainfarms/solarthing",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://evanm.website/2020/02/five-years-in-energy/",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://www.ycombinator.com/blog/rfs-climatetech",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://press.aboutamazon.com/news-releases/news-release-details/amazon-announces-2-billion-climate-pledge-fund-invest-companies",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://oliviercorradi.com/blog/lessons-learned-climate-tech/",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://www.maddyness.com/uk/2022/10/24/dont-let-the-great-esg-self-deception-infect-climate-tech-investing/",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://sifted.eu/articles/climate-tech-gigacorns-investors/",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=46385197",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://www.weplanet.org/post/eu-court-rules-nuclear-energy-is-clean-energy",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://arstechnica.com/tech-policy/2021/04/nuclear-should-be-considered-part-of-clean-energy-standard-white-house-says/",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "http://qz.com/859860/bill-gates-is-leading-a-new-1-billion-fund-focused-on-combatting-climate-change-through-innovation/?linkId=32225791",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://www.ft.com/content/9921f2b5-c910-4cec-a50f-cad453935a1a",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://www.carbonbrief.org/sea-level-rise-at-least-one-third-of-land-on-tropical-atolls-to-become-unsafe-by-2100",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://www.carbonbrief.org/qa-how-the-ipcc-narrowly-avoided-a-financial-precipice-and-what-happens-next",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://www.carbonbrief.org/qa-what-does-right-wing-victory-in-spain-mean-for-climate-and-energy",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://www.carbonbrief.org/media-reaction-who-is-to-blame-for-cop31-failure",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://www.carbonbrief.org/cb-live-carbon-brief-journalists-discuss-key-cop31-outcomes",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://www.carbonbrief.org/cop31-key-outcomes-for-food-forests-oceans-and-nature-at-the-un-climate-talks-in-antalya",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/07/trabant-gives-america-a-glimpse-of-a-closed-market-future/",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/07/ai-is-upending-mathematics-and-physics-should-we-be-concerned/",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/07/europes-hydrogen-needs-jump-2-7-times-when-cheaper-industrial-options-are-blocked/",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/06/coal-jobs-us-mines-closing-baaja-trump-fail/",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/06/australia-slightly-ahead-of-worldwide-rate-in-ev-adoption/",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/06/a-head-to-head-test-of-the-4th-generation-ecoflow-delta-3000-delta-3800/",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://www.canarymedia.com/articles/nuclear/terrapower-novel-reactor-nuclear-revival",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://www.canarymedia.com/articles/offshore-wind/canada-offshore-wind-development",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://www.canarymedia.com/articles/politics/permitting-bill-baaja-federal-regulation",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://www.canarymedia.com/articles/solar/america-solar-industry-new-tariffs",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://www.canarymedia.com/articles/utilities/california-regulators-rubberstamping-rate-hikes",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://www.canarymedia.com/articles/clean-energy/idaho-county-overturns-clean-energy-ban",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://www.energy.gov/srs/savannah-river-site-history-1990-present",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://www.energy.gov/srs/savannah-river-site-history-1950-1989",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://heatmap.news/am/israel-eisenkot-imo",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://heatmap.news/politics/spain-germany-nuclear",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://heatmap.news/am/baaja-spacex-tesla",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://heatmap.news/daily/13-thoughts-baaja-permitting-reform",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://heatmap.news/plus/the-fight/spotlight/new-york-solar-restrictions",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://heatmap.news/plus/the-fight/hotspots/cochise-arizona-spacex-data-center",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://heatmap.news/daily/heinrich-permitting-reform",
+      "date": "2026-12-07"
     }
   ]
 }
