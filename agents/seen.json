@@ -1,14 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://www.canarymedia.com/articles/nuclear/constellation-google-nuclear-uprates",
-      "date": "2026-10-10"
-    },
-    {
-      "url": "https://www.canarymedia.com/articles/food-and-farms/iowa-farm-county-battery-storage",
-      "date": "2026-10-10"
-    },
-    {
       "url": "https://arxiv.org/abs/2610.12606",
       "date": "2026-10-12"
     },
@@ -3547,6 +3539,162 @@
     {
       "url": "https://heatmap.news/daily/heinrich-permitting-reform",
       "date": "2026-12-07"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.11823",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.12688",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.12705",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.12176",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.12226",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.12602",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.13116",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.13460",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.13658",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://arxiv.org/abs/2404.04317",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.23952",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.14511",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/Matthew1471/Enphase-API",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://interactive.carbonbrief.org/carbon-sinks-explainer/index.html",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/09/387802/",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/09/wrightbus-hydrogen-buses-battery-supplier/",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/09/waymo-announces-huge-robotaxi-expansion/",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/08/western-oems-are-most-of-chinas-overcapacity-problem/",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/08/ev-batteries-lmr-research-argonne-oak-ridge-us/",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/08/report-u-s-solar-capacity-surpasses-300-gw-as-solar-storage-drive-76-of-2026-grid-capacity-additions/",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/08/environmental-advocates-renew-support-for-offshore-wind-as-americas-first-offshore-wind-project-reaches-a-decade-of-power/",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/08/sierra-club-reacts-to-tecos-plans-to-retire-coal-at-big-bend-power-plant/",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/08/gov-dewine-cements-his-legacy-of-siding-with-coal-industry-over-ohio-with-sb-151-signage/",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://www.canarymedia.com/articles/balcony-solar/new-york-governor-balcony-solar-bill",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://www.canarymedia.com/articles/electrification/california-flexible-service-connections-ev-charging",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://www.canarymedia.com/articles/batteries/duke-energy-builds-big-battery",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://www.canarymedia.com/articles/geothermal/hotbed-us-geothermal-energy-utah",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://www.canarymedia.com/articles/politics/north-carolina-democrats-clean-energy",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://www.canarymedia.com/articles/solar/global-solar-growth-slumped",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://heatmap.news/climate-tech/methane-removal",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://heatmap.news/am/saudi-westinghouse-aoc",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://heatmap.news/daily/data-center-non-disclosure-agreements-might-be-going-away",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://heatmap.news/politics/baaja-implementation-timeline",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://heatmap.news/podcast/transcript-can-energy-demand-spark-lasting-innovation",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://heatmap.news/podcast/can-energy-demand-spark-lasting-innovation",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://heatmap.news/am/farm-bill-ethanol",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://heatmap.news/daily/nrdc-sierra-club-big-green",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://heatmap.news/energy/baaja-offshore-wind",
+      "date": "2026-12-09"
     }
   ]
 }
