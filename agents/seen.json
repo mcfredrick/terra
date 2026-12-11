@@ -1,114 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://arxiv.org/abs/2610.12606",
-      "date": "2026-10-12"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.12654",
-      "date": "2026-10-12"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.12859",
-      "date": "2026-10-12"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.12902",
-      "date": "2026-10-12"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.13032",
-      "date": "2026-10-12"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.13495",
-      "date": "2026-10-12"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.13683",
-      "date": "2026-10-12"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.12662",
-      "date": "2026-10-12"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.13167",
-      "date": "2026-10-12"
-    },
-    {
-      "url": "https://arxiv.org/abs/2609.27769",
-      "date": "2026-10-12"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.12606",
-      "date": "2026-10-12"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.12654",
-      "date": "2026-10-12"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.12730",
-      "date": "2026-10-12"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.12859",
-      "date": "2026-10-12"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.12902",
-      "date": "2026-10-12"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.12909",
-      "date": "2026-10-12"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.13032",
-      "date": "2026-10-12"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.13167",
-      "date": "2026-10-12"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.13683",
-      "date": "2026-10-12"
-    },
-    {
-      "url": "https://github.com/ffunes/Omnibattery",
-      "date": "2026-10-12"
-    },
-    {
-      "url": "https://github.com/Velantis-Wind/VelantisWind",
-      "date": "2026-10-12"
-    },
-    {
-      "url": "https://github.com/sb-ai-lab/Eco2AI",
-      "date": "2026-10-12"
-    },
-    {
-      "url": "https://cleantechnica.com/2026/10/12/zero-emission-bus-procurement-battery-electric/",
-      "date": "2026-10-12"
-    },
-    {
-      "url": "https://cleantechnica.com/2026/10/11/mammoth-solar-panels-agrivoltaic-us-energy-policy-farmers-diesel/",
-      "date": "2026-10-12"
-    },
-    {
-      "url": "https://cleantechnica.com/2026/10/11/tesla-enables-v2h-bidirectional-charging-europe-completes-ev4eu-trial/",
-      "date": "2026-10-12"
-    },
-    {
-      "url": "https://cleantechnica.com/2026/10/10/battery-swap-uses-fewer-batteries-than-you-think/",
-      "date": "2026-10-12"
-    },
-    {
-      "url": "https://www.canarymedia.com/articles/transmission/california-amps-grid-upgrades",
-      "date": "2026-10-12"
-    },
-    {
       "url": "https://cleantechnica.com/2026/10/12/pebble-upgrades-the-2027-flow-turning-it-into-a-microgrid-to-power-your-adventures-your-home/",
       "date": "2026-10-13"
     },
@@ -3695,6 +3587,86 @@
     {
       "url": "https://heatmap.news/energy/baaja-offshore-wind",
       "date": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/zae-bayern/elpv-dataset",
+      "date": "2026-12-11"
+    },
+    {
+      "url": "https://www.carbonbrief.org/un-land-report-five-key-takeaways-for-climate-food-nature-and-people",
+      "date": "2026-12-11"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/10/sierra-club-argues-for-less-fossil-fuels-lower-costs-in-court/",
+      "date": "2026-12-11"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/10/new-baaja-law-requires-entergy-and-louisiana-psc-to-start-over-on-meta-gas-expansion-proposal/",
+      "date": "2026-12-11"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/10/over-220-million-miles-later-new-swiss-re-study-shows-waymos-safety-advantage-sharpened-at-commercial-scale/",
+      "date": "2026-12-11"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/10/port-maritime-logistics-sector-and-te-call-for-meaningful-action-to-prevent-relay-transhipment-relocation-maintain-the-environmental-integrity-of-eu-ets-and-preserve-the-level-playing-field-in-th/",
+      "date": "2026-12-11"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/10/rheems-new-torin-central-heat-pump-water-heater/",
+      "date": "2026-12-11"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/10/electric-barges-battery-logistics-rotterdam-china/",
+      "date": "2026-12-11"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/10/an-atlas-of-vanished-places-how-climate-change-is-rewriting-the-books-on-our-shelves/",
+      "date": "2026-12-11"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/10/making-energy-and-water-affordable-a-policy-agenda-for-michigans-new-leadership/",
+      "date": "2026-12-11"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/09/teslas-flawed-fsd-referral-program/",
+      "date": "2026-12-11"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/09/data-centers-power-grab-threatens-u-s-climate-progress/",
+      "date": "2026-12-11"
+    },
+    {
+      "url": "https://www.canarymedia.com/articles/geothermal/framingham-massachusetts-geothermal-heating-cooling-network-expansion",
+      "date": "2026-12-11"
+    },
+    {
+      "url": "https://www.canarymedia.com/articles/sea-transport/republicans-go-after-clean-port-rules",
+      "date": "2026-12-11"
+    },
+    {
+      "url": "https://www.canarymedia.com/articles/offshore-wind/east-coast-states-forward-offshore-wind",
+      "date": "2026-12-11"
+    },
+    {
+      "url": "https://www.canarymedia.com/articles/sponsored/connectivity-the-hidden-ingredient-in-energy-storage-success",
+      "date": "2026-12-11"
+    },
+    {
+      "url": "https://heatmap.news/daily/the-enormous-gas-powered-data-center-behind-a-market-dip",
+      "date": "2026-12-11"
+    },
+    {
+      "url": "https://heatmap.news/adaptation/utah-el-nino-ski",
+      "date": "2026-12-11"
+    },
+    {
+      "url": "https://heatmap.news/ideas/baaja-nhpa-tribes",
+      "date": "2026-12-11"
+    },
+    {
+      "url": "https://heatmap.news/daily/openais-energy-use-follows-a-bizarre-pattern",
+      "date": "2026-12-11"
     }
   ]
 }
