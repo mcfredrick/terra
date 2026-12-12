@@ -1,54 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://cleantechnica.com/2026/10/12/pebble-upgrades-the-2027-flow-turning-it-into-a-microgrid-to-power-your-adventures-your-home/",
-      "date": "2026-10-13"
-    },
-    {
-      "url": "https://www.canarymedia.com/articles/solar/qcells-aims-to-build-worlds-first-big-factory-for-next-gen-tandem-solar",
-      "date": "2026-10-13"
-    },
-    {
-      "url": "https://heatmap.news/am/totalenergies-solar",
-      "date": "2026-10-13"
-    },
-    {
-      "url": "https://heatmap.news/daily/math-problems-openai",
-      "date": "2026-10-13"
-    },
-    {
-      "url": "https://heatmap.news/climate/california-el-nino",
-      "date": "2026-10-13"
-    },
-    {
-      "url": "https://heatmap.news/am/isaias-simon-rachel",
-      "date": "2026-10-13"
-    },
-    {
-      "url": "https://heatmap.news/politics/jared-huffman-baaja",
-      "date": "2026-10-13"
-    },
-    {
-      "url": "https://heatmap.news/plus/the-fight/qa/wilderness-society-data-centers",
-      "date": "2026-10-13"
-    },
-    {
-      "url": "https://heatmap.news/plus/the-fight/hotspots/michigan-data-centers-midterms",
-      "date": "2026-10-13"
-    },
-    {
-      "url": "https://heatmap.news/plus/the-fight/spotlight/data-centers-permitting",
-      "date": "2026-10-13"
-    },
-    {
-      "url": "https://heatmap.news/electric-vehicles/electricity-prices-ev-charging",
-      "date": "2026-10-13"
-    },
-    {
-      "url": "https://heatmap.news/politics/oklahoma-insurance-commissioner",
-      "date": "2026-10-13"
-    },
-    {
       "url": "https://arxiv.org/abs/2610.14974",
       "date": "2026-10-14"
     },
@@ -3667,6 +3619,74 @@
     {
       "url": "https://heatmap.news/daily/openais-energy-use-follows-a-bizarre-pattern",
       "date": "2026-12-11"
+    },
+    {
+      "url": "https://github.com/ffunes/Omnibattery",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://www.carbonbrief.org/petroleum-mafia-what-drove-panamas-contrary-positions-at-cop31-and-shipping-talks",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/11/britain-grid-flexibility-savings-not-revenue-forecast/",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/11/could-electrified-flight-become-routine/",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/11/governments-extend-long-haul-flight-tax-exemptions-following-airline-lobbying/",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/11/driverless-evs-us-defense-army-autonomous-fleet/",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/10/geothermal-heating-cooling-can-cut-costs-carbon-in-us-buildings/",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/10/rivian-autonomy-ai-day-2026/",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://www.canarymedia.com/articles/solar/residential-solar-slump-rebound",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://www.canarymedia.com/articles/virtual-power-plants/vpps-new-permitting-law",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://www.canarymedia.com/articles/electric-vehicles/evs-winning-europe-gas-prices-rise",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://heatmap.news/plus/the-fight/spotlight/army-data-centers",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://heatmap.news/plus/the-fight/hotspots/project-marvel-qts",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://heatmap.news/plus/the-fight/qa/karl-andersen-lektra",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://heatmap.news/podcast/shift-key-165-gretchen-kershaw-ferc-baaja",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://heatmap.news/podcast/shift-key-165-gretchen-kershaw-ferc-baaja-transcript",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://heatmap.news/am/manchin-ira-europe-electricity",
+      "date": "2026-12-12"
     }
   ]
 }
