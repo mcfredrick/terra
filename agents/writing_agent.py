@@ -13,6 +13,7 @@ import time
 import httpx
 
 from config import BLOG_URL, BLOG_NAME
+from frontmatter import yaml_quote
 from holidays import get_holiday, Holiday
 from model_selector import build_candidate_list
 
@@ -500,7 +501,7 @@ def main() -> None:
     holiday_fields = ""
     if holiday:
         holiday_fields = (
-            f'\nholiday: "{holiday.name}"'
+            f'\nholiday: "{yaml_quote(holiday.name)}"'
             f'\nholiday_emoji: "{holiday.emoji}"'
             f'\nholiday_featured: {str(holiday.featured).lower()}'
         )
@@ -510,7 +511,7 @@ title: "{BLOG_NAME} Daily — {post_date_fmt}"
 date: {post_date}
 draft: false
 tags: [{", ".join(tags)}]
-description: "{description}"{holiday_fields}
+description: "{yaml_quote(description)}"{holiday_fields}
 ---"""
 
     post_content = front_matter + "\n\n" + body + "\n"
