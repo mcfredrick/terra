@@ -1,90 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://arxiv.org/abs/2610.22572",
-      "date": "2026-10-19"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.22787",
-      "date": "2026-10-19"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.22912",
-      "date": "2026-10-19"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.22972",
-      "date": "2026-10-19"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.23049",
-      "date": "2026-10-19"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.23524",
-      "date": "2026-10-19"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.23532",
-      "date": "2026-10-19"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.22555",
-      "date": "2026-10-19"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.23094",
-      "date": "2026-10-19"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.23216",
-      "date": "2026-10-19"
-    },
-    {
-      "url": "https://arxiv.org/abs/2608.09971",
-      "date": "2026-10-19"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.22572",
-      "date": "2026-10-19"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.22787",
-      "date": "2026-10-19"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.22912",
-      "date": "2026-10-19"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.22972",
-      "date": "2026-10-19"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.23049",
-      "date": "2026-10-19"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.23532",
-      "date": "2026-10-19"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.23524",
-      "date": "2026-10-19"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.23519",
-      "date": "2026-10-19"
-    },
-    {
-      "url": "https://github.com/adithyavemuri/WRF_tools",
-      "date": "2026-10-19"
-    },
-    {
-      "url": "https://cleantechnica.com/2026/10/19/verdox-carbon-capture-aluminum-economics/",
-      "date": "2026-10-19"
-    },
-    {
       "url": "https://github.com/mohammadrezwankhan/zephyrtrade",
       "date": "2026-10-20"
     },
@@ -3555,6 +3471,50 @@
     {
       "url": "https://canarymedia.com/articles/geothermal/iceland-geothermal-energy-lessons",
       "date": "2026-12-17"
+    },
+    {
+      "url": "www.carbonbrief.org/qa-why-china-is-joining-corsia-and-what-it-means-for-aviation-emissions",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://www.carbonbrief.org/climate-change-will-drive-catastrophic-mass-coral-bleaching-over-next-six-months",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/17/dutch-renewable-diesel-prices-show-why-barges-need-more-than-biofuels/",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/17/rivian-point-to-point-your-questions-answered/",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/17/fervo-geothermal-energy-trump-policy-coal-fail/",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://www.canarymedia.com/articles/solar/new-tariffs-first-solar-prices",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://www.canarymedia.com/articles/data-centers/off-grid-gas-plants-map-us",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://www.canarymedia.com/articles/carbon-capture/nations-first-carbon-capture-plant-backlash",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://heatmap.news/am/fervo-doe-chevron",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://heatmap.news/energy/el-nino-electricity-price-hub",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://heatmap.news/am/chinese-car-ban",
+      "date": "2026-12-18"
     }
   ]
 }
