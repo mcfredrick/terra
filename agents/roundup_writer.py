@@ -11,6 +11,7 @@ from pathlib import Path
 import httpx
 
 from config import BLOG_URL, BLOG_NAME
+from frontmatter import yaml_quote
 from model_selector import build_candidate_list
 
 OPENROUTER_API = "https://openrouter.ai/api/v1/chat/completions"
@@ -162,11 +163,11 @@ def main() -> None:
     title = topic['topic']
 
     front_matter = f"""---
-title: "{title}"
+title: "{yaml_quote(title)}"
 date: {post_date_str}
 draft: false
 tags: [roundup]
-description: "{description}"
+description: "{yaml_quote(description)}"
 ---
 
 """
