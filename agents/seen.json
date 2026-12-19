@@ -1,34 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://github.com/mohammadrezwankhan/zephyrtrade",
-      "date": "2026-10-20"
-    },
-    {
-      "url": "https://cleantechnica.com/2026/10/19/ultium-cells-to-bring-lmr-prismatic-battery-cell-production-to-tennessee-for-future-gm-evs/",
-      "date": "2026-10-20"
-    },
-    {
-      "url": "https://cleantechnica.com/2026/10/19/from-mine-to-magnet-to-motor-how-gm-is-building-critical-supply-chains-for-the-long-term/",
-      "date": "2026-10-20"
-    },
-    {
-      "url": "https://www.canarymedia.com/articles/offshore-wind/floating-turbine-global-collaboration-research",
-      "date": "2026-10-20"
-    },
-    {
-      "url": "https://www.canarymedia.com/articles/geothermal/geothermal-startup-power-seafloor-drilling",
-      "date": "2026-10-20"
-    },
-    {
-      "url": "https://www.canarymedia.com/articles/clean-aluminum/how-to-recover-more-scrap-metal-us",
-      "date": "2026-10-20"
-    },
-    {
-      "url": "https://heatmap.news/climate-tech/endurance-energy-subsea-geothermal",
-      "date": "2026-10-20"
-    },
-    {
       "url": "https://arxiv.org/abs/2610.27143",
       "date": "2026-10-21"
     },
@@ -3515,6 +3487,50 @@
     {
       "url": "https://heatmap.news/am/chinese-car-ban",
       "date": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/xgcm/xgcm",
+      "date": "2026-12-19"
+    },
+    {
+      "url": "https://github.com/CliMT/climt",
+      "date": "2026-12-19"
+    },
+    {
+      "url": "https://github.com/adithyavemuri/WRF_tools",
+      "date": "2026-12-19"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/18/e-bike-e-scooter-injuries-in-children-rising-sharply-across-the-us-new-research/",
+      "date": "2026-12-19"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/18/hyundai-motor-group-signs-investment-agreements-for-saemangeum-ai-data-center-solar-power-projects/",
+      "date": "2026-12-19"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/18/googles-data-centres-have-1-gw-of-demand-response-deals-the-computing-still-comes-first/",
+      "date": "2026-12-19"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/18/misconceptions-about-transport-are-an-effective-lobby/",
+      "date": "2026-12-19"
+    },
+    {
+      "url": "https://www.canarymedia.com/articles/solar/long-slow-boil-california-solar",
+      "date": "2026-12-19"
+    },
+    {
+      "url": "https://www.canarymedia.com/articles/clean-energy/wind-solar-revitalize-rural-county",
+      "date": "2026-12-19"
+    },
+    {
+      "url": "https://heatmap.news/plus/the-fight/spotlight/data-centers-nuclear",
+      "date": "2026-12-19"
+    },
+    {
+      "url": "https://heatmap.news/energy/wind-permitting-deal-freeze",
+      "date": "2026-12-19"
     }
   ]
 }
