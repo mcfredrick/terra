@@ -1,102 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://arxiv.org/abs/2610.27143",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.27897",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.28042",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.28108",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.28167",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.28324",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.28570",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.27793",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://arxiv.org/abs/2603.28704",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.03759",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.27143",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.27897",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.28042",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.28075",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.28108",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.28167",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.28324",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.28570",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://cleantechnica.com/2026/10/20/the-eu-clean-corporate-vehicles-regulation-the-industrial-economic-benefits-of-made-in-eu-electric-company-cars/",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://cleantechnica.com/2026/10/20/llegamos-a-madrid-waymo-is-coming-to-spain/",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://cleantechnica.com/2026/10/20/arctic-infrastructure-was-built-on-frozen-ground-thats-starting-to-thaw-drones-can-help-spot-the-permafrost-changes-coming/",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://cleantechnica.com/2026/10/20/how-recycled-minerals-from-gm-ev-batteries-are-helping-power-new-ones/",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://cleantechnica.com/2026/10/20/cities-across-the-world-are-sinking-because-of-groundwater-depletion-but-the-process-can-be-reversed/",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://www.canarymedia.com/articles/geothermal/new-york-first-utility-scale-thermal-network",
-      "date": "2026-10-21"
-    },
-    {
       "url": "https://arxiv.org/abs/2610.28804",
       "date": "2026-10-22"
     },
@@ -3531,6 +3435,106 @@
     {
       "url": "https://heatmap.news/energy/wind-permitting-deal-freeze",
       "date": "2026-12-19"
+    },
+    {
+      "url": "https://github.com/mohammadrezwankhan/zephyrtrade",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://github.com/google/GNM",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://www.technologyreview.com/2026/10/08/1145920/climate-tech-companies-list/",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://www.carbonbrief.org/what-the-democratic-republic-of-the-congos-2035-climate-pledge-means-for-forests",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://www.carbonbrief.org/qa-what-andy-burnhams-uk-10-year-plan-means-for-climate-energy-and-nature",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/19/xpeng-p7-an-almost-perfect-ev-that-us-politicians-wont-let-you-buy/",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/19/hyundai-motor-group-to-donate-battery-research-equipment-to-support-joint-research-at-iit-bombay-and-iit-madras/",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/19/ai-uber-alles-conquers-all/",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/19/gary-gensler-on-the-possibilty-of-an-ai-boom-and-bust-cycle/",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/19/arena-funds-janus-battery-swapping-freight-corridor/",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/19/wind-power-diptyque-cargo-shipping-emissions-vela-norsepower-neoline-gtwings/",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/19/japan-wants-to-beam-solar-power-from-orbit-its-already-curtailing-2-5-twh-on-earth/",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/18/solar-storage-industry-statement-on-senate-passage-of-farm-bill/",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://www.canarymedia.com/articles/clean-energy/biggest-us-clean-energy-stories-2026",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://www.canarymedia.com/articles/emissions-reduction/long-fought-plan-to-burn-wood-dies",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://www.energy.gov/nrr/secretary-rick-perry-january-2017-december-2019",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://www.energy.gov/nrr/secretary-bill-richardson-1998-2001",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://www.energy.gov/nrr/secretary-federico-pena-march-1997-june-1998",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://www.energy.gov/nrr/secretary-hazel-r-oleary-administration-january-1993-january-1997",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://www.energy.gov/nrr/secretary-ernest-moniz-ii-august-2015-january-2017",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://www.energy.gov/nrr/secretary-ernest-moniz-i-may-2013-july-2015",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://heatmap.news/plus/the-fight/hotspots/coastal-virginia-marl",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://heatmap.news/podcast/shift-key-167-why-we-cant-have-nice-things",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://heatmap.news/podcast/shift-key-167-why-we-cant-have-nice-things-trasncript",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://heatmap.news/daily/the-big-two",
+      "date": "2026-12-20"
     }
   ]
 }
