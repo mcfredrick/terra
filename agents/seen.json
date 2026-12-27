@@ -1,134 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://arxiv.org/abs/2610.36236",
-      "date": "2026-10-28"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.36252",
-      "date": "2026-10-28"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.36357",
-      "date": "2026-10-28"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.36378",
-      "date": "2026-10-28"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.36426",
-      "date": "2026-10-28"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.36441",
-      "date": "2026-10-28"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.36474",
-      "date": "2026-10-28"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.36555",
-      "date": "2026-10-28"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.36678",
-      "date": "2026-10-28"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.36871",
-      "date": "2026-10-28"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.36186",
-      "date": "2026-10-28"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.36297",
-      "date": "2026-10-28"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.36301",
-      "date": "2026-10-28"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.36810",
-      "date": "2026-10-28"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.36944",
-      "date": "2026-10-28"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.37325",
-      "date": "2026-10-28"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.36888",
-      "date": "2026-10-28"
-    },
-    {
-      "url": "https://arxiv.org/abs/2408.05797",
-      "date": "2026-10-28"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.36236",
-      "date": "2026-10-28"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.36252",
-      "date": "2026-10-28"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.36357",
-      "date": "2026-10-28"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.36426",
-      "date": "2026-10-28"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.36555",
-      "date": "2026-10-28"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.36678",
-      "date": "2026-10-28"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.36871",
-      "date": "2026-10-28"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.37478",
-      "date": "2026-10-28"
-    },
-    {
-      "url": "https://electrek.co/2023/11/23/large-amounts-of-carbon-capture-as-a-solution-is-an-illusion-iea/",
-      "date": "2026-10-28"
-    },
-    {
-      "url": "https://cleantechnica.com/2026/10/27/central-heat-pump-water-heaters-are-on-the-up-up/",
-      "date": "2026-10-28"
-    },
-    {
-      "url": "https://cleantechnica.com/2026/10/27/ford-fathom-evs-bidirectional-charging-us-market/",
-      "date": "2026-10-28"
-    },
-    {
-      "url": "https://cleantechnica.com/2026/10/27/worlds-largest-electric-ferry-enters-service-in-buenos-aires/",
-      "date": "2026-10-28"
-    },
-    {
-      "url": "https://www.canarymedia.com/articles/heat-pumps/more-heat-pumps-good-for-grid",
-      "date": "2026-10-28"
-    },
-    {
-      "url": "https://heatmap.news/electric-vehicles/ford-fathom-bidirectional-charging",
-      "date": "2026-10-28"
-    },
-    {
       "url": "https://github.com/pvlib/pvlib-python",
       "date": "2026-10-29"
     },
@@ -3403,6 +3275,26 @@
     {
       "url": "https://cleantechnica.com/2026/12/25/japan-china-automotive-venture-sets-ev-kei-car-for-2027-launch/",
       "date": "2026-12-26"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/26/green-hydrogen-beats-natural-gas-brickworks-uk-wienerberger/",
+      "date": "2026-12-27"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/26/wind-power-repowering-us-energy-policy/",
+      "date": "2026-12-27"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/26/xpeng-yoyo-offers-business-class-robotaxi-service/",
+      "date": "2026-12-27"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/24/two-months-later-is-teslas-robotaxi-still-compounding-at-20-a-week/",
+      "date": "2026-12-27"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/26/spacex-is-building-data-centers-faster-than-anyone-are-they-helping-or-hurting-the-climate/",
+      "date": "2026-12-27"
     }
   ]
 }
