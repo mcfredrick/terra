@@ -1,26 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://github.com/MJP-76/KirkHillWindFarm",
-      "date": "2026-11-01"
-    },
-    {
-      "url": "https://cleantechnica.com/2026/10/31/antwerp-electric-mobile-harbour-cranes/",
-      "date": "2026-11-01"
-    },
-    {
-      "url": "https://www.energy.gov/cmei/systems/solar-achievements-timeline",
-      "date": "2026-11-01"
-    },
-    {
-      "url": "https://www.energy.gov/ne/timeline-rtg-and-rhu-space-missions",
-      "date": "2026-11-01"
-    },
-    {
-      "url": "https://heatmap.news/am/data-center-emissions-2678167004",
-      "date": "2026-11-01"
-    },
-    {
       "url": "https://arxiv.org/abs/2610.40822",
       "date": "2026-11-02"
     },
@@ -3339,6 +3319,50 @@
     {
       "url": "https://heatmap.news/electric-vehicles/cybertruck-eulogy",
       "date": "2026-12-30"
+    },
+    {
+      "url": "https://github.com/green-coding-solutions/green-metrics-tool",
+      "date": "2026-12-31"
+    },
+    {
+      "url": "https://github.com/green-coding-solutions/eco-ci-energy-estimation",
+      "date": "2026-12-31"
+    },
+    {
+      "url": "https://electrek.co/2023/11/23/large-amounts-of-carbon-capture-as-a-solution-is-an-illusion-iea/",
+      "date": "2026-12-31"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/31/europes-hydrogen-pipeline-plans-need-a-customer-check/",
+      "date": "2026-12-31"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/30/media-predicts-massive-charging-chaos-over-holidays/",
+      "date": "2026-12-31"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/30/indias-solar-additions-rise-28-to-record-as-adani-leads-battery-buildout/",
+      "date": "2026-12-31"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/30/powerstead-heads-to-virginia-to-help-cut-electric-bills-under-jan-1-plug-in-solar-law/",
+      "date": "2026-12-31"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/30/update-the-latest-on-chinas-4000-meter-flying-generators/",
+      "date": "2026-12-31"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/30/ev-charging-gender-gap-public-safety-female/",
+      "date": "2026-12-31"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/30/why-dutch-geothermal-heat-is-growing-so-slowly/",
+      "date": "2026-12-31"
+    },
+    {
+      "url": "https://heatmap.news/climate/2026-islands",
+      "date": "2026-12-31"
     }
   ]
 }
