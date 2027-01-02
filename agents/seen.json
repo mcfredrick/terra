@@ -1,82 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://arxiv.org/abs/2611.00167",
-      "date": "2026-11-03"
-    },
-    {
-      "url": "https://arxiv.org/abs/2611.00170",
-      "date": "2026-11-03"
-    },
-    {
-      "url": "https://arxiv.org/abs/2611.00533",
-      "date": "2026-11-03"
-    },
-    {
-      "url": "https://arxiv.org/abs/2611.00575",
-      "date": "2026-11-03"
-    },
-    {
-      "url": "https://arxiv.org/abs/2611.00611",
-      "date": "2026-11-03"
-    },
-    {
-      "url": "https://arxiv.org/abs/2611.00739",
-      "date": "2026-11-03"
-    },
-    {
-      "url": "https://arxiv.org/abs/2611.00766",
-      "date": "2026-11-03"
-    },
-    {
-      "url": "https://arxiv.org/abs/2611.00761",
-      "date": "2026-11-03"
-    },
-    {
-      "url": "https://arxiv.org/abs/2611.00928",
-      "date": "2026-11-03"
-    },
-    {
-      "url": "https://github.com/fvaleye/tracarbon",
-      "date": "2026-11-03"
-    },
-    {
-      "url": "https://github.com/ESCOMP/CESM",
-      "date": "2026-11-03"
-    },
-    {
-      "url": "https://github.com/OpenSourceAWE/KiteControllers.jl",
-      "date": "2026-11-03"
-    },
-    {
-      "url": "https://cleantechnica.com/2026/11/02/more-of-the-same-expensive-dependence-on-fossil-fuels-in-tep-and-aps-2026-energy-plans/",
-      "date": "2026-11-03"
-    },
-    {
-      "url": "https://cleantechnica.com/2026/11/02/as-diesel-costs-surge-for-farmers-rural-businesses-solar-offers-a-lifeline/",
-      "date": "2026-11-03"
-    },
-    {
-      "url": "https://cleantechnica.com/2026/11/02/electric-trucks-us-canada-battery-swapping-trade-wars/",
-      "date": "2026-11-03"
-    },
-    {
-      "url": "https://www.canarymedia.com/articles/batteries/batteries-not-gas-plants-for-data-centers",
-      "date": "2026-11-03"
-    },
-    {
-      "url": "https://heatmap.news/daily/rhodium-transmission-benefits",
-      "date": "2026-11-03"
-    },
-    {
-      "url": "https://heatmap.news/energy/rhodium-group-modeling-permitting-bill",
-      "date": "2026-11-03"
-    },
-    {
-      "url": "https://heatmap.news/politics/baaja-transmission",
-      "date": "2026-11-03"
-    },
-    {
       "url": "https://arxiv.org/abs/2404.10021",
       "date": "2026-11-04"
     },
@@ -3271,6 +3195,34 @@
     {
       "url": "https://www.energy.gov/ne/timeline-rtg-and-rhu-space-missions",
       "date": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/MJP-76/KirkHillWindFarm",
+      "date": "2027-01-02"
+    },
+    {
+      "url": "https://github.com/Boavizta/boavizta",
+      "date": "2027-01-02"
+    },
+    {
+      "url": "https://cleantechnica.com/2027/01/01/toyota-kei-truck-solid-state-ev-battery-us-market/",
+      "date": "2027-01-02"
+    },
+    {
+      "url": "https://cleantechnica.com/2027/01/01/kehua-tech-ranks-no-1-in-global-pcs-750-kw-shipments-among-chinese-brands-reinforcing-its-strength-in-utility-scale-energy-storage/",
+      "date": "2027-01-02"
+    },
+    {
+      "url": "https://cleantechnica.com/2027/01/01/electric-aircraft-solar-powered-us-army-navy-airforce-marines-drones-votl/",
+      "date": "2027-01-02"
+    },
+    {
+      "url": "https://cleantechnica.com/2027/01/01/chinese-automakers-have-already-reshaped-philippine-auto-market/",
+      "date": "2027-01-02"
+    },
+    {
+      "url": "https://www.canarymedia.com/articles/clean-energy/quiz-how-well-do-you-remember-2026s-top-clean-energy-news",
+      "date": "2027-01-02"
     }
   ]
 }
